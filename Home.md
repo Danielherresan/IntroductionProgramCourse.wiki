@@ -1,5 +1,2 @@
-Welcome to the IntroductionProgramCourse wiki!
+En este Repositorio de GitHub veremos una introducción a la programación haciendo uso de Python. 
 
-```python 
- print ("Hello word")
-```
