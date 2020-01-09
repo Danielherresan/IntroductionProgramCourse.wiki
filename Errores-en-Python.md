@@ -1,3 +1,4 @@
+```python
 import sys
 #creemos nuestro propio error
 
@@ -61,3 +62,4 @@ else:
         print(fnf_error)
 finally:
     print('Esto se ejecuta siempre')
+```
