@@ -11,7 +11,7 @@ import sys
 # Definir que solo corre sobre un sistema operativo
 # assert ('linux' in sys.platform), "Este código corre solo en linux."
 
-#extructura try except
+# try except
 def linux_interaction():
     assert ('linux' in sys.platform), "Esta fúncion solo se ejecutará en Linux."
     print('Si eres Linux este mensaje aparecerá en pantalla.')
