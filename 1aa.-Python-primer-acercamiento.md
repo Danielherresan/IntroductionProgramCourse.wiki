@@ -28,9 +28,13 @@ En lo que refiere a inteligencia artificial python es el preferido de muchos por
 
 En Big Data suele ser muy empleado para el manejo de datos y extracción de información mediante el procesamiento de la data. En este caso suele ser empleado librerías tales como pydop, Dask y pyspark.
 
+![big data](https://www.analyticsinsight.net/wp-content/uploads/2019/11/BigData-1024x682-1024x682.jpg)
+
 ## Data Science
 
 La comunidad cientificada a dado un cambio completo de su lenguaje tradicional matlab, cuando se crearon librerías en python que le permitian hacer las mismas operaciones sobre sus datos y generación de graficos que su lenguaje tradicional, con la única diferencia que python es un software libre y por lo tanto no incurren en gastos adicionales, librerías muy conocidas por la comunidad cientifica son las siguientes: pandas, numpy, matplotlib y seaborn
+
+![datascience](https://www.cvpcorp.com/wp-content/uploads/2019/03/DataScience-Engineering_Copy.png)
 
 ## Automatización, seguridad y frameworks de pruebas
 
